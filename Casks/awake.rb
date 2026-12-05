@@ -1,6 +1,6 @@
 cask "awake" do
-  version "1.2.1"
-  sha256 "36408da32392ca393f13da473a951d86e872aa22b29436873473332717934477"
+  version "1.2.2"
+  sha256 "00a097027c102c80310d06402049b417db8b3e628d2b69a418a97705b94c9313"
 
   url "https://github.com/betterCallHex/awake/releases/download/v#{version}/Awake-#{version}.dmg"
   name "Awake"
