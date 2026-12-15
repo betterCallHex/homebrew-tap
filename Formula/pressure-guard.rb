@@ -14,6 +14,7 @@ class PressureGuard < Formula
 
   def install
     system "cargo", "install", *std_cargo_args
+    bin.install_symlink "pressure-guard" => "pgd"
     pkgshare.install "config.example.toml"
   end
 
