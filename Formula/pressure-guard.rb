@@ -1,8 +1,8 @@
 class PressureGuard < Formula
   desc "Keeps a Mac responsive while many coding agents run in parallel"
   homepage "https://github.com/betterCallHex/pressure-guard"
-  url "https://github.com/betterCallHex/pressure-guard/archive/refs/tags/v0.9.1.tar.gz"
-  sha256 "1c4f3c6fadc547e10866cb47f272a24dc113f626519a042ebdf25140cfe8a3b3"
+  url "https://github.com/betterCallHex/pressure-guard/archive/refs/tags/v0.9.2.tar.gz"
+  sha256 "6389a11824b43025ff3ea5aa21899fee75a2c812632b8d2bf963fc64186f4341"
 
   livecheck do
     url :stable
