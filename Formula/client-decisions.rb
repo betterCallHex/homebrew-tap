@@ -3,8 +3,8 @@ class ClientDecisions < Formula
   homepage "https://github.com/betterCallHex/client-decisions"
   url "git@github.com:betterCallHex/client-decisions.git",
       using:    :git,
-      tag:      "v0.0.3",
-      revision: "2b57e1380738d4932ebb3c0980d080d35eaa8b17"
+      tag:      "v0.0.4",
+      revision: "2b242cd7a30aee381b5f99194c2c32e66a119485"
 
   depends_on "rust" => :build
 
