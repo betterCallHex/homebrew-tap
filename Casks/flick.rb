@@ -1,6 +1,6 @@
 cask "flick" do
-  version "0.6.0"
-  sha256 "6239c5bce95101482d8c447b7a2d6146449a116c7f776f01da374d8ed90c99b0"
+  version "0.7.0"
+  sha256 "cef05f6d475919f7bfc7eb19fc06372a961b37ac07a4fea704855d06870060de"
 
   url "https://github.com/betterCallHex/flick/releases/download/v#{version}/Flick-#{version}.dmg"
   name "Flick"
